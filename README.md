@@ -12,4 +12,4 @@ If your shift isn't exactly an hour, you can add minutes by using a colon. Note 
 The third input should be what time you clocked it. Examples: `5:50` , `7:31` , `8:15`
 
 ## Break Time
-The last input should be the break you took in minutes. 1 hour = 60. Examples: `30` , `47`, `60` , `120`
+The last input should be the break you took in minutes. 1 hour = `60` . Examples: `30` , `47`, `60` , `120`
