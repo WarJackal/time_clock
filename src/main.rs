@@ -3,7 +3,6 @@ pub mod gui;
 use std::io;
 use iced::widget;
 use iced::Element;
-use iced::futures::pin_mut;
 /*
 All code is written by myself any notes I have is there
 so I can remember the how and why I did it. This project
