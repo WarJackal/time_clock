@@ -1,0 +1,12 @@
+/home/clovis/Documents/rustprojects/gui-time-clock/target/debug/deps/iced-a5e8534361c2a910.d: /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/lib.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/error.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/application.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/application/timed.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/daemon.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/time.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/window.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/window/icon.rs
+
+/home/clovis/Documents/rustprojects/gui-time-clock/target/debug/deps/libiced-a5e8534361c2a910.rmeta: /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/lib.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/error.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/application.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/application/timed.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/daemon.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/time.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/window.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/window/icon.rs
+
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/lib.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/error.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/application.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/application/timed.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/daemon.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/time.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/window.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced-0.14.0/src/window/icon.rs:

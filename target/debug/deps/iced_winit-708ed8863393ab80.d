@@ -1,0 +1,11 @@
+/home/clovis/Documents/rustprojects/gui-time-clock/target/debug/deps/iced_winit-708ed8863393ab80.d: /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/lib.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/clipboard.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/conversion.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/error.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/proxy.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/window.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/window/state.rs
+
+/home/clovis/Documents/rustprojects/gui-time-clock/target/debug/deps/libiced_winit-708ed8863393ab80.rmeta: /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/lib.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/clipboard.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/conversion.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/error.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/proxy.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/window.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/window/state.rs
+
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/lib.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/clipboard.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/conversion.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/error.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/proxy.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/window.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/iced_winit-0.14.0/src/window/state.rs:

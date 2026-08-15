@@ -1,0 +1,11 @@
+/home/clovis/Documents/rustprojects/gui-time-clock/target/debug/deps/cryoglyph-a905efadb0009c46.d: /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/lib.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/cache.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/error.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/text_atlas.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/text_render.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/viewport.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/shader.wgsl
+
+/home/clovis/Documents/rustprojects/gui-time-clock/target/debug/deps/libcryoglyph-a905efadb0009c46.rmeta: /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/lib.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/cache.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/error.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/text_atlas.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/text_render.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/viewport.rs /home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/shader.wgsl
+
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/lib.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/cache.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/error.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/text_atlas.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/text_render.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/viewport.rs:
+/home/clovis/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/cryoglyph-0.1.0/src/shader.wgsl:
